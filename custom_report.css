@@ -1,0 +1,35 @@
+/* CSS to be used in pytest html report */
+thead {
+    color: black;
+    font-weight: bold;
+    background: gold;
+}
+
+td {
+    color: black;
+}
+
+body {
+    color: black;
+}
+
+tr {
+    font-weight: bold;
+}
+
+.passed.results-table-row{
+   background: mediumseagreen;
+}
+
+.failed.results-table-row{
+   background: indianred;
+}
+
+.failed.results-table-row .col-result{
+        color: darkred;
+ }
+
+.passed.results-table-row .col-result{
+   color: darkgreen;
+}
+
